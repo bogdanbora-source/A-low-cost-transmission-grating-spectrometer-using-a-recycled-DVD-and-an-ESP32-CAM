@@ -1,0 +1,9 @@
+cff-version: 1.1.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: Joe
+  given-names: Johnson
+orcid: https://orcid.org/0000-0000-0000-0000
+title:bogdanbora-source/A-low-cost-transmission-grating-spectrometer-using-a-recycled-DVD-and-an-ESP32-CAM: A low-cost transmission-grating spectrometer using a recycled DVD and an ESP32-CAM sensor for detection of solar Fraunhofer lines
+version: esp32_cam
+date-released: 2026-08-16
